@@ -1,0 +1,14 @@
+    [
+    {
+        "id": 1,
+        "nama": "Nasi Goreng",
+        "harga": 35000,
+        "gambar": "https://images.unsplash.com/photo-1512058560366-cd2427ff06b3?auto=format&fit=crop&w=500&q=80"
+    },
+    {
+        "id": 2,
+        "nama": "Pizza Margharet",
+        "harga": 50000,
+        "gambar": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=500&q=80"
+    }
+    ]

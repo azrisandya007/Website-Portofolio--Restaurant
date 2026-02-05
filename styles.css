@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    }
+
+/* Styling untuk batang navbar-nya */
+.navbar {
+    padding: 15px 0; /* 15px untuk atas-bawah, 0 untuk kiri-kanan */
+    transition: 0.3s;
+    background-color: #1B1B1B !important;
+}
+
+/* Styling untuk jarak antar menu (Home, Delivery, About) */
+.nav-link {
+    margin-left: 20px;    /* Kasih spasi antar tulisan menu */
+    font-weight: 500;     /* Biar tulisan agak sedikit tebal dan pro */
+    color: #FFFFFF !important;
+}
+
+/* Styling untuk Brand/Logo (Sazzyriy's Restaurant) */
+.navbar-brand {
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+/* Efek saat mouse mendekat ke tulisan menu */
+.nav-link:hover {
+    color: #D4AF37 !important; /* Warna Metallic Gold */
+    transition: 0.3s; /* Biar transisinya halus, nggak kaget */
+    text-shadow: 0px 0px 8px rgba(212, 175, 55, 0.5); /* Efek cahaya tipis */
+}
+
+/* Efek saat mouse mendekat ke nama Restoran (Brand) */
+.navbar-brand:hover {
+    color: #D4AF37 !important;
+    transition: 0.3s;
+}
+
+/* Bikin garis hamburger jadi warna emas */
+.navbar-toggler {
+    border-color: #D4AF37 !important;
+}
+
+.navbar-toggler-icon {
+    filter: invert(72%) sepia(55%) saturate(415%) hue-rotate(1deg) brightness(96%) contrast(90%);
+    /* Filter di atas mengubah icon putih menjadi warna emas */
+}
+
+.hero {
+    /* Memberi background warna atau gambar */
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)), url('P.jpg');
+    background-size: cover;
+    background-position: center;
+    
+    height: 90vh; /* 90% dari tinggi layar */
+    display: flex;
+    justify-content: center; /* Tengah secara horizontal */
+    align-items: center;     /* Tengah secara vertikal */
+    text-align: center;
+    color: #fff;
+    }
+
+    .hero-content h1 {
+    font-size: 3rem; /* Ukuran teks besar */
+    margin-bottom: 10px;
+    }
+
+    .hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: #fff;
+    }
+
+    /* Tombol Hero */
+    .btn-hero {
+    display: inline-block;
+    background-color: #D4AF37 !important;
+    color: #1B1B1B;
+    text-decoration: none;
+    font-weight: 600;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 50px; /* Biar lebih bulat dan modern */
+    transition: all ;
+    }
+
+    .btn-hero:hover {
+    background-color: #0057b300;
+    box-shadow: 0 5px 15px rgba(238, 255, 0, 0.9);
+    }
+
+footer {
+    background-color: #1a1a1a; /* Hitam gelap biar senada sama interior resto */
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    width: 100%;
+}
+
+.footer-content p {
+    font-size: 14px;
+    margin-bottom: 10px;
+    opacity: 0.8; /* Bikin tulisan gak terlalu mencolok */
+}
+
+.socials {
+    font-size: 13px;
+    color: #007bff; /* Warna biru yang sama dengan tombol kamu */
+}
+
+.socials span {
+    cursor: pointer;
+    margin: 0 10px;
+}
+
+.socials span:hover {
+    text-decoration: underline; /* Ada efek garis bawah pas disentuh kursor */
+}

@@ -1,0 +1,190 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+    body {
+        background: linear-gradient(-45deg, #ce32b9, #fa2e2e, #4acce0, #cb2fee);
+        background-size: 400% 400%;
+        animation: gradientBG 10s ease infinite;
+        color: #333;
+        overflow-x: hidden;
+        min-height: 100vh;
+        height: 100%;
+    }
+
+                @keyframes gradientBG {
+                    0% { background-position: 0% 50%; }
+                    50% { background-position: 100% 50%; }
+                    100% { background-position: 0% 50%; }
+                }
+
+.portfolio-container {
+    width: 100%; /* Agar pas dengan layar */
+    max-width: 900px;
+    margin: 0 auto; /* Biar tetap di tengah */
+}
+
+.card {
+    background: white;
+    border-radius: 25px; 
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08); 
+    padding: 30px;
+    text-align: center;
+    margin-bottom: 25px;
+    border: 1px solid rgba(255, 255, 255, 0.3); /* Sedikit garis tepi transparan */
+    transition: transform 0.3s ease; /* Biar ada efek pas kursor lewat */
+}
+
+/* Kita pakai selector yang sangat kuat agar tidak didepak elemen lain */
+div.card {
+    transition: all 0.3s ease-in-out !important;
+    cursor: pointer !important;
+    position: relative;
+    z-index: 5;
+}
+
+div.card:hover {
+    transform: translateY(-15px) scale(1.02) !important;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3) !important;
+    background-color: #ffffff !important;
+}
+
+/* Bingkai Profil */
+.profile-frame {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid #007bff; /* Biru yang sama dengan websitemu */
+    margin: 0 auto 20px;
+    overflow: hidden;
+    background-color: #ddd;
+}
+
+.profile-frame {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%; /* Bulat sempurna */
+    border: 5px solid #007bff;
+    margin: 0 auto 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 123, 255, 0.2); /* Shadow biru tipis */
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+}
+
+.profile-frame img {
+    width: 100%;
+    height: 100%;
+    /* Ini rahasianya agar foto tidak gepeng */
+    object-fit: cover; 
+    /* Ini untuk mengatur posisi foto (biar wajah pas di tengah) */
+    object-position: center top; 
+    display: block;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+}
+
+.profile-frame img:hover {
+    transform: scale(1.1); /* Foto membesar sedikit */
+    border-color: #ff416c; /* Berubah warna mengikuti gradasi background */
+    box-shadow: 0 0 20px rgba(255, 65, 108, 0.4);
+}
+
+.upper-card h1 {
+    margin-top: 20px; 
+    font-weight: 700;
+    color: #333;
+    clear: both; /* Memastikan tidak ada elemen yang menghalangi */
+}
+
+.description {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* Layout Bawah (3 Kolom) */
+.lower-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.info-card {
+    transition: all 0.3s ease;
+}
+
+/* Tambahan: Bikin link "View Project" berubah warna saat card di-hover */
+.info-card:hover .view-link {
+    color: #ff416c;
+    letter-spacing: 1px; /* Teks sedikit merenggang biar keren */
+}
+
+.info-card h3 {
+    color: #007bff;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.info-card ul {
+    list-style: none;
+    font-size: 13px;
+    color: #555;
+}
+
+.status-tag {
+    background: #e7f3ff;
+    color: #007bff;
+    padding: 5px 15px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.view-link {
+    display: inline-block;
+    margin-top: 10px;
+    color: #007bff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.view-link:hover {
+    text-decoration: underline;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card {
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+/* Baris bawah munculnya agak telat dikit biar estetik */
+.lower-content {
+    animation: fadeInUp 1s ease forwards;
+    animation-delay: 0.2s;
+    opacity: 0; /* Mulai dari transparan */
+}

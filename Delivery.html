@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Makanan - Sazzyriy's Restaurant</title>
+    <link href="bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+    <nav class="navbar navbar-expand-lg navbar-dark shadow sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="Home.html">Sazzyriy's Restaurant</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link" href="Home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="Delivery.html">Delivery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="About.html">About</a>
+                    </li>
+                    </ul>
+                    
+
+                </div>
+                </div>
+            </nav>
+
+    <section class="delivery-section">
+    <div class="container">
+        <h2 class="text-center text-gold mb-5">Our Delicious Menu</h2>
+        <div class="row" id="menu-container">
+            </div>
+    </div>
+
+</section>
+
+<div class="fixed-bottom bg-dark border-top border-warning p-3">
+    <div class="container">
+        <div id="ringkasanPesanan" class="mb-3" style="max-height: 120px; overflow-y: auto; color: #bbb; font-size: 0.9rem;">
+            <p class="m-0 italic text-secondary">Belum ada pesanan...</p>
+        </div>
+
+        <div class="d-flex justify-content-between align-items-center">
+            <div>
+                <h5 class="text-secondary m-0" style="font-size: 0.8rem;">Total Pembayaran:</h5>
+                <h4 class="text-white fw-bold m-0" id="totalHarga">Rp 0</h4>
+            </div>
+            <button class="btn btn-warning fw-bold px-4 py-2" onclick="kirimWhatsApp()">
+                Pesan via WA
+            </button>
+        </div>
+    </div>
+</div>
+    </div>
+</div>
+
+    <script src="bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

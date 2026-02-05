@@ -1,0 +1,100 @@
+* {
+    font-family: 'Poppins';
+    margin: 0;
+    padding: 0;
+}
+
+/* Ganti background merah di Delivery */
+.delivery-section {
+    background-color: #121212; /* Hitam matte agar foto makanan menonjol */
+    padding: 50px 0;
+    min-height: 100vh;
+}
+
+/* Styling untuk batang navbar-nya */
+.navbar {
+    padding: 12px 0; /* 15px untuk atas-bawah, 0 untuk kiri-kanan */
+    transition: 0.3s;
+    background-color: #1B1B1B !important;
+}
+
+/* Styling untuk jarak antar menu (Home, Delivery, About) */
+.nav-link {
+    margin-left: 20px;    /* Kasih spasi antar tulisan menu */
+    font-weight: 500;     /* Biar tulisan agak sedikit tebal dan pro */
+    color: #FFFFFF !important;
+}
+
+/* Styling untuk Brand/Logo (Sazzyriy's Restaurant) */
+.navbar-brand {
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+/* Efek saat mouse mendekat ke tulisan menu */
+.nav-link:hover {
+    color: #D4AF37 !important; /* Warna Metallic Gold */
+    transition: 0.3s; /* Biar transisinya halus, nggak kaget */
+    text-shadow: 0px 0px 8px rgba(212, 175, 55, 0.5); /* Efek cahaya tipis */
+}
+
+/* Efek saat mouse mendekat ke nama Restoran (Brand) */
+.navbar-brand:hover {
+    color: #D4AF37 !important;
+    transition: 0.3s;
+}
+
+/* Bikin garis hamburger jadi warna emas */
+.navbar-toggler {
+    border-color: #D4AF37 !important;
+}
+
+.navbar-toggler-icon {
+    filter: invert(72%) sepia(55%) saturate(415%) hue-rotate(1deg) brightness(96%) contrast(90%);
+    /* Filter di atas mengubah icon putih menjadi warna emas */
+}
+
+.text-gold {
+    color: #D4AF37 !important;
+}
+
+/* Styling Card Makanan */
+.card {
+    background-color: #1b1b1b; /* Gelap senada navbar */
+    border: 1px solid #333;
+    border-radius: 15px;
+    padding: 15px;
+    color: white;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #D4AF37; /* Border jadi emas saat di-hover */
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+    border-radius: 15px 15px 0 0;
+    object-fit: cover;
+    height: 200px;
+}
+
+.fixed-bottom {
+    background-color: #1b1b1b !important;
+    border-top: 2px solid #D4AF37;
+    padding: 15px 0;
+}
+
+.btn-whatsapp {
+    background-color: #25D366;
+    color: white;
+    border-radius: 50px;
+    font-weight: bold;
+}
+
+/* Animasi tombol saat diklik */
+.btn-primary:active {
+    transform: scale(0.9); /* Tombol seolah-olah mendem ke dalam */
+    transition: 0.1s;
+}
